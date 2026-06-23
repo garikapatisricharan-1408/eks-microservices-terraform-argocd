@@ -1,0 +1,16 @@
+variable "aws_region"          { default = "ap-south-1" }
+variable "environment"          { default = "production" }
+variable "project_name"         { default = "charan-eks" }
+variable "kubernetes_version"   { default = "1.29" }
+variable "vpc_cidr"             { default = "10.0.0.0/16" }
+variable "public_subnet_cidrs"  { default = ["10.0.1.0/24", "10.0.2.0/24"] }
+variable "private_subnet_cidrs" { default = ["10.0.10.0/24", "10.0.11.0/24"] }
+variable "availability_zones"   { default = ["ap-south-1a", "ap-south-1b"] }
+variable "node_instance_types"  { default = ["t3.medium"] }
+variable "node_desired_size"    { default = 2 }
+variable "node_min_size"        { default = 1 }
+variable "node_max_size"        { default = 5 }
+variable "db_instance_class"    { default = "db.t3.micro" }
+variable "db_name"              { default = "appdb" }
+variable "db_username"          { default = "charandb" }
+variable "db_password"          { sensitive = true }
